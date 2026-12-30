@@ -216,7 +216,6 @@ export default function Register() {
                 aria-label={showPassword ? "Hide password" : "Show password"}
                 className="px-3 text-sm font-medium text-teal-800"
               >
-                {showPassword ? "Hide" : "Show"}
               </button>
             </div>
             {errors.password && (
@@ -269,7 +268,6 @@ export default function Register() {
                 }
                 className="px-3 text-sm font-medium text-teal-800"
               >
-                {showConfirmPassword ? "Hide" : "Show"}
               </button>
             </div>
             {errors.confirmPassword && (
